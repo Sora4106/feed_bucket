@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '1.1.22+109-github-20261204000518';
+const APP_VERSION = '__APP_VERSION__';
 const CACHE_NAME = `feed-bucket-pwa-${APP_VERSION}`;
 const APP_SHELL = [
   './',
